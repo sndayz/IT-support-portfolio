@@ -10,7 +10,7 @@ The articles had grown one at a time, each in its own layout. Some had no escala
 
 | Item | Details |
 |---|---|
-| Ticketing system | GLPI 11 on Ubuntu (`192.168.56.30`), users synced from Active Directory ([AD ↔ GLPI integration](README.md)) |
+| Ticketing system | GLPI 11 on Ubuntu (`192.168.56.30`), users synced from Active Directory ([AD ↔ GLPI integration](GLPI%20-%20AD%20Integration.md)) |
 | Articles | 13, in three categories: *Accounts / Access*, *Devices*, *Service Desk (policy and contacts)* |
 | Audience | Tier 1 technicians (published to the whole organisation entity in GLPI) |
 | Drafts | Written in Markdown first, then published in GLPI |
